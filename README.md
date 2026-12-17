@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
   <img src="https://img.shields.io/badge/Isaac%20Sim-4.5.0-76B900.svg" alt="Isaac Sim 4.5.0">
   <img src="https://img.shields.io/badge/ROS-Noetic-22314E.svg" alt="ROS Noetic">
+  <a href="https://github.com/jiushipanta/SRU_Odin_ros2"><img src="https://img.shields.io/badge/ROS2-Humble-22314E.svg" alt="ROS2 Humble"></a>
   <img src="https://img.shields.io/badge/Sensor-Odin1-FF6F00.svg" alt="Sensor: Odin1">
   <a href="https://www.bilibili.com/video/BV1LaNq6yEpX"><img src="https://img.shields.io/badge/Video-bilibili-pink" alt="bilibili"></a>
 </p>
@@ -48,6 +49,7 @@ Project page: <https://michaelfyang.github.io/sru-project-website/>
 
 ### Related Work
 
+- **[SRU_Odin_ros2](https://github.com/jiushipanta/SRU_Odin_ros2)** — **ROS2 Humble adaptation** of the SRU Odin deployment code.
 - **[ManifoldTech Real2Sim Tutorial](https://github.com/ManifoldTechLtd/MT-Real2Sim-Tutorial)** — Transform the real world into a simulated environment using Q9000.
 - **[Odin-Nav-Stack](https://github.com/ManifoldTechLtd/Odin-Nav-Stack)** — A full-stack navigation framework based on Odin, integrating end-to-end navigation (NeuPAN), classical navigation, modular navigation, VLM, YOLO object detection, and VLN (Vision-and-Language Navigation) into a unified system.
 
@@ -341,6 +343,8 @@ recurrent actor can be validated independently:
 ---
 
 ## 8. Real-Hardware Deployment
+
+> **ROS2 Humble adaptation:** <https://github.com/jiushipanta/SRU_Odin_ros2>
 
 ### 8.1 Hardware & Software Requirements
 
